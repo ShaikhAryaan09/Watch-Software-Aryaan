@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<DOCUMENT Type="Advanced Installer" CreateVersion="23.4" version="23.4" Modules="simple" RootPath="." Language="sq" Id="{664FF536-7EDC-4AAB-84AC-1C12555A2433}">
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiPropsComponent">
+    <ROW Property="AI_BITMAP_DISPLAY_MODE" Value="0"/>
+    <ROW Property="ALLUSERS" Value="1"/>
+    <ROW Property="ARPCOMMENTS" Value="Kjo bazë e të dhënave të instaluesit përmban logjikën dhe të dhënat e nevojshme për të instaluar [|ProductName]." ValueLocId="*"/>
+    <ROW Property="Manufacturer" Value="Shaikh Aryaan"/>
+    <ROW Property="ProductCode" Value="1052:{ABB6CAD5-0C18-47B5-8271-2003D15E1062} " Type="16"/>
+    <ROW Property="ProductLanguage" Value="1033"/>
+    <ROW Property="ProductName" Value="Watch Sales"/>
+    <ROW Property="ProductVersion" Value="1.0.0" Options="32"/>
+    <ROW Property="SecureCustomProperties" Value="OLDPRODUCTS;AI_NEWERPRODUCTFOUND"/>
+    <ROW Property="UpgradeCode" Value="{A945D2E5-74DD-49AA-BEDB-E53ED89101A0}"/>
+    <ROW Property="WindowsType9X" MultiBuildValue="DefaultBuild:Windows 9x/ME" ValueLocId="-"/>
+    <ROW Property="WindowsType9XDisplay" MultiBuildValue="DefaultBuild:Windows 9x/ME" ValueLocId="-"/>
+    <ROW Property="WindowsTypeNT40" MultiBuildValue="DefaultBuild:Windows NT 4.0" ValueLocId="-"/>
+    <ROW Property="WindowsTypeNT40Display" MultiBuildValue="DefaultBuild:Windows NT 4.0" ValueLocId="-"/>
+    <ROW Property="WindowsTypeNT50" MultiBuildValue="DefaultBuild:Windows 2000" ValueLocId="-"/>
+    <ROW Property="WindowsTypeNT50Display" MultiBuildValue="DefaultBuild:Windows 2000" ValueLocId="-"/>
+    <ROW Property="WindowsTypeNT5X" MultiBuildValue="DefaultBuild:Windows XP/2003" ValueLocId="-"/>
+    <ROW Property="WindowsTypeNT5XDisplay" MultiBuildValue="DefaultBuild:Windows XP/2003" ValueLocId="-"/>
+    <ROW Property="WindowsTypeNT60" MultiBuildValue="DefaultBuild:Windows Vista/Server 2008" ValueLocId="-"/>
+    <ROW Property="WindowsTypeNT60Display" MultiBuildValue="DefaultBuild:Windows Vista/Server 2008" ValueLocId="-"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiDirsComponent">
+    <ROW Directory="APPDIR" Directory_Parent="TARGETDIR" DefaultDir="APPDIR:." IsPseudoRoot="1" DirectoryOptions="3"/>
+    <ROW Directory="Output_Dir" Directory_Parent="dist_Dir" DefaultDir="Output" DirectoryOptions="3"/>
+    <ROW Directory="TARGETDIR" DefaultDir="SourceDir"/>
+    <ROW Directory="WatchSalesApp_Dir" Directory_Parent="watch_software_Dir" DefaultDir="WATCHS~3|WatchSalesApp" DirectoryOptions="3"/>
+    <ROW Directory="Watch_Dir" Directory_Parent="watch_software_Dir" DefaultDir="Watch" DirectoryOptions="3"/>
+    <ROW Directory="build_Dir" Directory_Parent="watch_software_Dir" DefaultDir="build" DirectoryOptions="3"/>
+    <ROW Directory="dist_Dir" Directory_Parent="watch_software_Dir" DefaultDir="dist" DirectoryOptions="3"/>
+    <ROW Directory="localpycs_Dir" Directory_Parent="main_Dir" DefaultDir="LOCALP~1|localpycs" DirectoryOptions="3"/>
+    <ROW Directory="main_Dir" Directory_Parent="build_Dir" DefaultDir="main" DirectoryOptions="3"/>
+    <ROW Directory="part1_Dir" Directory_Parent="watchSalescache_Dir" DefaultDir="part1" DirectoryOptions="3"/>
+    <ROW Directory="watchSalesSetupFiles_Dir" Directory_Parent="watch_software_Dir" DefaultDir="WATCHS~2|watch Sales-SetupFiles" DirectoryOptions="3"/>
+    <ROW Directory="watchSalescache_Dir" Directory_Parent="watch_software_Dir" DefaultDir="WATCHS~1|watch Sales-cache" DirectoryOptions="3"/>
+    <ROW Directory="watch_software_Dir" Directory_Parent="APPDIR" DefaultDir="WATCH_~1|watch_software" DirectoryOptions="3"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.SideBySideGuidComponent">
+    <ROW Component="APPDIR" Value="{8ACF9193-ECDC-4830-A411-CEFA146A7F34}"/>
+    <ROW Component="ProductInformation" Value="{4D5198B9-E05B-4DA8-BA34-ABE61A5666C9}"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiCompsComponent">
+    <ROW Component="APPDIR" ComponentId="{8ACF9193-ECDC-4830-A411-CEFA146A7F34}" Directory_="APPDIR" Attributes="0"/>
+    <ROW Component="Analysis00.toc" ComponentId="{FA67FA90-1166-4596-B500-56D8D51C6BF9}" Directory_="main_Dir" Attributes="0" KeyPath="Analysis00.toc" Type="0"/>
+    <ROW Component="ProductInformation" ComponentId="{4D5198B9-E05B-4DA8-BA34-ABE61A5666C9}" Directory_="APPDIR" Attributes="4" KeyPath="Version"/>
+    <ROW Component="cacheIndex.txt" ComponentId="{974B7C37-3B23-432A-A394-E869A2C73546}" Directory_="watchSalescache_Dir" Attributes="0" KeyPath="cacheIndex.txt" Type="0"/>
+    <ROW Component="disk1.cab" ComponentId="{FCB92B29-98A6-4D1B-95B3-B3DDC39547D5}" Directory_="part1_Dir" Attributes="0" KeyPath="disk1.cab" Type="0"/>
+    <ROW Component="favicon.ico" ComponentId="{64028300-F72A-427B-B04D-98BDDECF179C}" Directory_="watch_software_Dir" Attributes="0" KeyPath="favicon.ico" Type="0"/>
+    <ROW Component="main.exe" ComponentId="{8EB03A39-556F-4FBF-B4F9-8FAD4EFE0A0F}" Directory_="dist_Dir" Attributes="256" KeyPath="main.exe"/>
+    <ROW Component="monthly_report.png" ComponentId="{998489F5-2499-49A7-B9E8-D78A86CBCD72}" Directory_="Watch_Dir" Attributes="0" KeyPath="monthly_report.png" Type="0"/>
+    <ROW Component="mysetup.exe" ComponentId="{85AD993D-68E2-4449-B9BC-FBCFDC1B9858}" Directory_="Output_Dir" Attributes="0" KeyPath="mysetup.exe"/>
+    <ROW Component="pyimod01_archive.pyc" ComponentId="{0CA9BB1C-3ED4-4A24-ABD7-98B9B3824A3B}" Directory_="localpycs_Dir" Attributes="0" KeyPath="pyimod01_archive.pyc" Type="0"/>
+    <ROW Component="sales.db" ComponentId="{EBC5C250-65B3-4A23-87E3-04ADD606060B}" Directory_="dist_Dir" Attributes="0" KeyPath="sales.db" Type="0"/>
+    <ROW Component="sales.db_1" ComponentId="{41B63487-E5CD-4814-BECF-70CF25433558}" Directory_="WatchSalesApp_Dir" Attributes="0" KeyPath="sales.db_2" Type="0"/>
+    <ROW Component="watch.msi" ComponentId="{8A923A8E-A666-4444-BD3F-8F611FFD53D9}" Directory_="watchSalesSetupFiles_Dir" Attributes="0" KeyPath="watch.msi" Type="0"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiFeatsComponent">
+    <ROW Feature="MainFeature" Title="MainFeature" Description="Description" Display="1" Level="1" Directory_="APPDIR" Attributes="0"/>
+    <ATTRIBUTE name="CurrentFeature" value="MainFeature"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiFilesComponent">
+    <ROW File="Analysis00.toc" Component_="Analysis00.toc" FileName="ANALYS~1.TOC|Analysis-00.toc" Version="65535.65535.65535.65535" Attributes="0" SourcePath="build\main\Analysis-00.toc" SelfReg="false"/>
+    <ROW File="base_library.zip" Component_="Analysis00.toc" FileName="BASE_L~1.ZIP|base_library.zip" Version="65535.65535.65535.65535" Attributes="0" SourcePath="build\main\base_library.zip" SelfReg="false"/>
+    <ROW File="EXE00.toc" Component_="Analysis00.toc" FileName="EXE-00.toc" Version="65535.65535.65535.65535" Attributes="0" SourcePath="build\main\EXE-00.toc" SelfReg="false"/>
+    <ROW File="pyimod01_archive.pyc" Component_="pyimod01_archive.pyc" FileName="PYIMOD~1.PYC|pyimod01_archive.pyc" Version="65535.65535.65535.65535" Attributes="0" SourcePath="build\main\localpycs\pyimod01_archive.pyc" SelfReg="false"/>
+    <ROW File="pyimod02_importers.pyc" Component_="pyimod01_archive.pyc" FileName="PYIMOD~2.PYC|pyimod02_importers.pyc" Version="65535.65535.65535.65535" Attributes="0" SourcePath="build\main\localpycs\pyimod02_importers.pyc" SelfReg="false"/>
+    <ROW File="pyimod03_ctypes.pyc" Component_="pyimod01_archive.pyc" FileName="PYIMOD~3.PYC|pyimod03_ctypes.pyc" Version="65535.65535.65535.65535" Attributes="0" SourcePath="build\main\localpycs\pyimod03_ctypes.pyc" SelfReg="false"/>
+    <ROW File="pyimod04_pywin32.pyc" Component_="pyimod01_archive.pyc" FileName="PYIMOD~4.PYC|pyimod04_pywin32.pyc" Version="65535.65535.65535.65535" Attributes="0" SourcePath="build\main\localpycs\pyimod04_pywin32.pyc" SelfReg="false"/>
+    <ROW File="struct.pyc" Component_="pyimod01_archive.pyc" FileName="struct.pyc" Version="65535.65535.65535.65535" Attributes="0" SourcePath="build\main\localpycs\struct.pyc" SelfReg="false"/>
+    <ROW File="main.pkg" Component_="Analysis00.toc" FileName="main.pkg" Version="65535.65535.65535.65535" Attributes="0" SourcePath="build\main\main.pkg" SelfReg="false"/>
+    <ROW File="PKG00.toc" Component_="Analysis00.toc" FileName="PKG-00.toc" Version="65535.65535.65535.65535" Attributes="0" SourcePath="build\main\PKG-00.toc" SelfReg="false"/>
+    <ROW File="PYZ00.pyz" Component_="Analysis00.toc" FileName="PYZ-00.pyz" Version="65535.65535.65535.65535" Attributes="0" SourcePath="build\main\PYZ-00.pyz" SelfReg="false"/>
+    <ROW File="PYZ00.toc" Component_="Analysis00.toc" FileName="PYZ-00.toc" Version="65535.65535.65535.65535" Attributes="0" SourcePath="build\main\PYZ-00.toc" SelfReg="false"/>
+    <ROW File="warnmain.txt" Component_="Analysis00.toc" FileName="WARN-M~1.TXT|warn-main.txt" Version="65535.65535.65535.65535" Attributes="0" SourcePath="build\main\warn-main.txt" SelfReg="false"/>
+    <ROW File="xrefmain.html" Component_="Analysis00.toc" FileName="XREF-M~1.HTM|xref-main.html" Version="65535.65535.65535.65535" Attributes="0" SourcePath="build\main\xref-main.html" SelfReg="false"/>
+    <ROW File="main.exe" Component_="main.exe" FileName="main.exe" Version="65535.65535.65535.65535" Attributes="0" SourcePath="dist\main.exe" SelfReg="false" DigSign="true"/>
+    <ROW File="mysetup.exe" Component_="mysetup.exe" FileName="mysetup.exe" Version="65535.65535.65535.65535" Attributes="0" SourcePath="dist\Output\mysetup.exe" SelfReg="false" DigSign="true"/>
+    <ROW File="sales.db" Component_="sales.db" FileName="sales.db" Version="65535.65535.65535.65535" Attributes="0" SourcePath="dist\sales.db" SelfReg="false"/>
+    <ROW File="sales.xlsx" Component_="sales.db" FileName="SALES~1.XLS|sales.xlsx" Version="65535.65535.65535.65535" Attributes="0" SourcePath="dist\sales.xlsx" SelfReg="false"/>
+    <ROW File="w.iss" Component_="sales.db" FileName="w.iss" Version="65535.65535.65535.65535" Attributes="0" SourcePath="dist\w.iss" SelfReg="false"/>
+    <ROW File="favicon.ico" Component_="favicon.ico" FileName="favicon.ico" Version="65535.65535.65535.65535" Attributes="0" SourcePath="favicon.ico" SelfReg="false"/>
+    <ROW File="main.py" Component_="favicon.ico" FileName="main.py" Version="65535.65535.65535.65535" Attributes="0" SourcePath="main.py" SelfReg="false"/>
+    <ROW File="main.spec" Component_="favicon.ico" FileName="MAIN~1.SPE|main.spec" Version="65535.65535.65535.65535" Attributes="0" SourcePath="main.spec" SelfReg="false"/>
+    <ROW File="PyWhatKit_DB.txt" Component_="favicon.ico" FileName="PYWHAT~1.TXT|PyWhatKit_DB.txt" Version="65535.65535.65535.65535" Attributes="0" SourcePath="PyWhatKit_DB.txt" SelfReg="false"/>
+    <ROW File="sales.db_1" Component_="favicon.ico" FileName="sales.db" Version="65535.65535.65535.65535" Attributes="0" SourcePath="sales.db" SelfReg="false"/>
+    <ROW File="sales.xlsx_1" Component_="favicon.ico" FileName="SALES~1.XLS|sales.xlsx" Version="65535.65535.65535.65535" Attributes="0" SourcePath="sales.xlsx" SelfReg="false"/>
+    <ROW File="monthly_report.png" Component_="monthly_report.png" FileName="MONTHL~1.PNG|monthly_report.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\monthly_report.png" SelfReg="false"/>
+    <ROW File="report.png" Component_="monthly_report.png" FileName="report.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\report.png" SelfReg="false"/>
+    <ROW File="report_20260121_201706.png" Component_="monthly_report.png" FileName="REPORT~1.PNG|report_20260121_201706.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\report_20260121_201706.png" SelfReg="false"/>
+    <ROW File="sales_20251208_174837.xlsx" Component_="monthly_report.png" FileName="SALES_~1.XLS|sales_20251208_174837.xlsx" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\sales_20251208_174837.xlsx" SelfReg="false"/>
+    <ROW File="watch_report_1765904190.png" Component_="monthly_report.png" FileName="WATCH_~1.PNG|watch_report_1765904190.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_report_1765904190.png" SelfReg="false"/>
+    <ROW File="watch_report_20260121_194836.png" Component_="monthly_report.png" FileName="WATCH_~2.PNG|watch_report_20260121_194836.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_report_20260121_194836.png" SelfReg="false"/>
+    <ROW File="watch_report_20260121_194907.png" Component_="monthly_report.png" FileName="WATCH_~3.PNG|watch_report_20260121_194907.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_report_20260121_194907.png" SelfReg="false"/>
+    <ROW File="watch_report_20260121_194936.png" Component_="monthly_report.png" FileName="WATCH_~4.PNG|watch_report_20260121_194936.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_report_20260121_194936.png" SelfReg="false"/>
+    <ROW File="watch_sales_20260121_195744.png" Component_="monthly_report.png" FileName="WATCH_~5.PNG|watch_sales_20260121_195744.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_20260121_195744.png" SelfReg="false"/>
+    <ROW File="watch_sales_20260121_195833.png" Component_="monthly_report.png" FileName="WATCH_~6.PNG|watch_sales_20260121_195833.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_20260121_195833.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251206_002849.png" Component_="monthly_report.png" FileName="WATCH_~7.PNG|watch_sales_report_20251206_002849.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251206_002849.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251206_003038.png" Component_="monthly_report.png" FileName="WATCH_~8.PNG|watch_sales_report_20251206_003038.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251206_003038.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251206_003107.png" Component_="monthly_report.png" FileName="WATCH_~9.PNG|watch_sales_report_20251206_003107.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251206_003107.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251206_003155.png" Component_="monthly_report.png" FileName="WATCH~10.PNG|watch_sales_report_20251206_003155.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251206_003155.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251206_003225.png" Component_="monthly_report.png" FileName="WATCH~11.PNG|watch_sales_report_20251206_003225.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251206_003225.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251206_003305.png" Component_="monthly_report.png" FileName="WATCH~12.PNG|watch_sales_report_20251206_003305.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251206_003305.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251206_003514.png" Component_="monthly_report.png" FileName="WATCH~13.PNG|watch_sales_report_20251206_003514.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251206_003514.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251206_003751.png" Component_="monthly_report.png" FileName="WATCH~14.PNG|watch_sales_report_20251206_003751.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251206_003751.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251206_004100.png" Component_="monthly_report.png" FileName="WATCH~15.PNG|watch_sales_report_20251206_004100.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251206_004100.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251206_004147.png" Component_="monthly_report.png" FileName="WATCH~16.PNG|watch_sales_report_20251206_004147.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251206_004147.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251206_004222.png" Component_="monthly_report.png" FileName="WATCH~17.PNG|watch_sales_report_20251206_004222.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251206_004222.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251206_004310.png" Component_="monthly_report.png" FileName="WATCH~18.PNG|watch_sales_report_20251206_004310.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251206_004310.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251206_004451.png" Component_="monthly_report.png" FileName="WATCH~19.PNG|watch_sales_report_20251206_004451.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251206_004451.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251206_004657.png" Component_="monthly_report.png" FileName="WATCH~20.PNG|watch_sales_report_20251206_004657.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251206_004657.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251206_004732.png" Component_="monthly_report.png" FileName="WATCH~21.PNG|watch_sales_report_20251206_004732.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251206_004732.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251206_004834.png" Component_="monthly_report.png" FileName="WATCH~22.PNG|watch_sales_report_20251206_004834.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251206_004834.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251206_004909.png" Component_="monthly_report.png" FileName="WATCH~23.PNG|watch_sales_report_20251206_004909.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251206_004909.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251206_005001.png" Component_="monthly_report.png" FileName="WATCH~24.PNG|watch_sales_report_20251206_005001.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251206_005001.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251206_235829.png" Component_="monthly_report.png" FileName="WATCH~25.PNG|watch_sales_report_20251206_235829.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251206_235829.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251206_235902.png" Component_="monthly_report.png" FileName="WATCH~26.PNG|watch_sales_report_20251206_235902.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251206_235902.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251207_000025.png" Component_="monthly_report.png" FileName="WATCH~27.PNG|watch_sales_report_20251207_000025.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251207_000025.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251207_000204.png" Component_="monthly_report.png" FileName="WATCH~28.PNG|watch_sales_report_20251207_000204.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251207_000204.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251207_000235.png" Component_="monthly_report.png" FileName="WATCH~29.PNG|watch_sales_report_20251207_000235.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251207_000235.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251207_000236.png" Component_="monthly_report.png" FileName="WATCH~30.PNG|watch_sales_report_20251207_000236.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251207_000236.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251207_000251.png" Component_="monthly_report.png" FileName="WATCH~31.PNG|watch_sales_report_20251207_000251.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251207_000251.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251207_000253.png" Component_="monthly_report.png" FileName="WATCH~32.PNG|watch_sales_report_20251207_000253.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251207_000253.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251207_000619.png" Component_="monthly_report.png" FileName="WATCH~33.PNG|watch_sales_report_20251207_000619.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251207_000619.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_173556.png" Component_="monthly_report.png" FileName="WATCH~34.PNG|watch_sales_report_20251208_173556.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_173556.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_173623.png" Component_="monthly_report.png" FileName="WATCH~35.PNG|watch_sales_report_20251208_173623.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_173623.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_173648.png" Component_="monthly_report.png" FileName="WATCH~36.PNG|watch_sales_report_20251208_173648.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_173648.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_173735.png" Component_="monthly_report.png" FileName="WATCH~37.PNG|watch_sales_report_20251208_173735.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_173735.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_175045.png" Component_="monthly_report.png" FileName="WATCH~38.PNG|watch_sales_report_20251208_175045.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_175045.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_175400.png" Component_="monthly_report.png" FileName="WATCH~39.PNG|watch_sales_report_20251208_175400.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_175400.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_175815.png" Component_="monthly_report.png" FileName="WATCH~40.PNG|watch_sales_report_20251208_175815.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_175815.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_175842.png" Component_="monthly_report.png" FileName="WATCH~41.PNG|watch_sales_report_20251208_175842.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_175842.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_184241.png" Component_="monthly_report.png" FileName="WATCH~42.PNG|watch_sales_report_20251208_184241.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_184241.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_184308.png" Component_="monthly_report.png" FileName="WATCH~43.PNG|watch_sales_report_20251208_184308.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_184308.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_185107.png" Component_="monthly_report.png" FileName="WATCH~44.PNG|watch_sales_report_20251208_185107.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_185107.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_185138.png" Component_="monthly_report.png" FileName="WATCH~45.PNG|watch_sales_report_20251208_185138.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_185138.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_185505.png" Component_="monthly_report.png" FileName="WATCH~46.PNG|watch_sales_report_20251208_185505.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_185505.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_185608.png" Component_="monthly_report.png" FileName="WATCH~47.PNG|watch_sales_report_20251208_185608.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_185608.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_185733.png" Component_="monthly_report.png" FileName="WATCH~48.PNG|watch_sales_report_20251208_185733.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_185733.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_191654.png" Component_="monthly_report.png" FileName="WATCH~49.PNG|watch_sales_report_20251208_191654.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_191654.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_193237.png" Component_="monthly_report.png" FileName="WATCH~50.PNG|watch_sales_report_20251208_193237.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_193237.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_193931.png" Component_="monthly_report.png" FileName="WATCH~51.PNG|watch_sales_report_20251208_193931.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_193931.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_194154.png" Component_="monthly_report.png" FileName="WATCH~52.PNG|watch_sales_report_20251208_194154.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_194154.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_195605.png" Component_="monthly_report.png" FileName="WATCH~53.PNG|watch_sales_report_20251208_195605.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_195605.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_230416.png" Component_="monthly_report.png" FileName="WATCH~54.PNG|watch_sales_report_20251208_230416.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_230416.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_230522.png" Component_="monthly_report.png" FileName="WATCH~55.PNG|watch_sales_report_20251208_230522.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_230522.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251208_230811.png" Component_="monthly_report.png" FileName="WATCH~56.PNG|watch_sales_report_20251208_230811.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251208_230811.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251213_162230.png" Component_="monthly_report.png" FileName="WATCH~57.PNG|watch_sales_report_20251213_162230.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251213_162230.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251216_123353.png" Component_="monthly_report.png" FileName="WATCH~58.PNG|watch_sales_report_20251216_123353.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251216_123353.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251216_123428.png" Component_="monthly_report.png" FileName="WATCH~59.PNG|watch_sales_report_20251216_123428.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251216_123428.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251216_123513.png" Component_="monthly_report.png" FileName="WATCH~60.PNG|watch_sales_report_20251216_123513.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251216_123513.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251216_141300.png" Component_="monthly_report.png" FileName="WATCH~61.PNG|watch_sales_report_20251216_141300.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251216_141300.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251216_141347.png" Component_="monthly_report.png" FileName="WATCH~62.PNG|watch_sales_report_20251216_141347.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251216_141347.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251216_221255.png" Component_="monthly_report.png" FileName="WATCH~63.PNG|watch_sales_report_20251216_221255.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251216_221255.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251216_225237.png" Component_="monthly_report.png" FileName="WATCH~64.PNG|watch_sales_report_20251216_225237.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251216_225237.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251219_224634.png" Component_="monthly_report.png" FileName="WATCH~65.PNG|watch_sales_report_20251219_224634.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251219_224634.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251219_224702.png" Component_="monthly_report.png" FileName="WATCH~66.PNG|watch_sales_report_20251219_224702.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251219_224702.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251219_224838.png" Component_="monthly_report.png" FileName="WATCH~67.PNG|watch_sales_report_20251219_224838.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251219_224838.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251219_224903.png" Component_="monthly_report.png" FileName="WATCH~68.PNG|watch_sales_report_20251219_224903.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251219_224903.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251221_220502.png" Component_="monthly_report.png" FileName="WATCH~69.PNG|watch_sales_report_20251221_220502.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251221_220502.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251221_220547.png" Component_="monthly_report.png" FileName="WATCH~70.PNG|watch_sales_report_20251221_220547.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251221_220547.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251221_220613.png" Component_="monthly_report.png" FileName="WATCH~71.PNG|watch_sales_report_20251221_220613.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251221_220613.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251221_220639.png" Component_="monthly_report.png" FileName="WATCH~72.PNG|watch_sales_report_20251221_220639.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251221_220639.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251224_213037.png" Component_="monthly_report.png" FileName="WATCH~73.PNG|watch_sales_report_20251224_213037.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251224_213037.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251224_213104.png" Component_="monthly_report.png" FileName="WATCH~74.PNG|watch_sales_report_20251224_213104.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251224_213104.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251227_125334.png" Component_="monthly_report.png" FileName="WATCH~75.PNG|watch_sales_report_20251227_125334.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251227_125334.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251227_125435.png" Component_="monthly_report.png" FileName="WATCH~76.PNG|watch_sales_report_20251227_125435.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251227_125435.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251227_125506.png" Component_="monthly_report.png" FileName="WATCH~77.PNG|watch_sales_report_20251227_125506.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251227_125506.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251227_125532.png" Component_="monthly_report.png" FileName="WATCH~78.PNG|watch_sales_report_20251227_125532.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251227_125532.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251227_125534.png" Component_="monthly_report.png" FileName="WATCH~79.PNG|watch_sales_report_20251227_125534.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251227_125534.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251229_164100.png" Component_="monthly_report.png" FileName="WATCH~80.PNG|watch_sales_report_20251229_164100.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251229_164100.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251229_164127.png" Component_="monthly_report.png" FileName="WATCH~81.PNG|watch_sales_report_20251229_164127.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251229_164127.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251229_164154.png" Component_="monthly_report.png" FileName="WATCH~82.PNG|watch_sales_report_20251229_164154.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251229_164154.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251230_225348.png" Component_="monthly_report.png" FileName="WATCH~83.PNG|watch_sales_report_20251230_225348.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251230_225348.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20251230_225414.png" Component_="monthly_report.png" FileName="WATCH~84.PNG|watch_sales_report_20251230_225414.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20251230_225414.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20260107_140429.png" Component_="monthly_report.png" FileName="WATCH~85.PNG|watch_sales_report_20260107_140429.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20260107_140429.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20260107_140501.png" Component_="monthly_report.png" FileName="WATCH~86.PNG|watch_sales_report_20260107_140501.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20260107_140501.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20260113_214638.png" Component_="monthly_report.png" FileName="WATCH~87.PNG|watch_sales_report_20260113_214638.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20260113_214638.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20260113_214704.png" Component_="monthly_report.png" FileName="WATCH~88.PNG|watch_sales_report_20260113_214704.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20260113_214704.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20260114_215533.png" Component_="monthly_report.png" FileName="WATCH~89.PNG|watch_sales_report_20260114_215533.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20260114_215533.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20260114_215534.png" Component_="monthly_report.png" FileName="WATCH~90.PNG|watch_sales_report_20260114_215534.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20260114_215534.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20260114_215554.png" Component_="monthly_report.png" FileName="WATCH~91.PNG|watch_sales_report_20260114_215554.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20260114_215554.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20260114_221308.png" Component_="monthly_report.png" FileName="WATCH~92.PNG|watch_sales_report_20260114_221308.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20260114_221308.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20260114_221337.png" Component_="monthly_report.png" FileName="WATCH~93.PNG|watch_sales_report_20260114_221337.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20260114_221337.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20260114_221421.png" Component_="monthly_report.png" FileName="WATCH~94.PNG|watch_sales_report_20260114_221421.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20260114_221421.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20260114_221446.png" Component_="monthly_report.png" FileName="WATCH~95.PNG|watch_sales_report_20260114_221446.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20260114_221446.png" SelfReg="false"/>
+    <ROW File="watch_sales_report_20260121_194013.png" Component_="monthly_report.png" FileName="WATCH~96.PNG|watch_sales_report_20260121_194013.png" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Watch\watch_sales_report_20260121_194013.png" SelfReg="false"/>
+    <ROW File="cacheIndex.txt" Component_="cacheIndex.txt" FileName="CACHEI~1.TXT|cacheIndex.txt" Version="65535.65535.65535.65535" Attributes="0" SourcePath="watch Sales-cache\cacheIndex.txt" SelfReg="false"/>
+    <ROW File="disk1.cab" Component_="disk1.cab" FileName="disk1.cab" Version="65535.65535.65535.65535" Attributes="0" SourcePath="watch Sales-cache\part1\disk1.cab" SelfReg="false"/>
+    <ROW File="outputinfo.ini" Component_="disk1.cab" FileName="OUTPUT~1.INI|output-info.ini" Version="65535.65535.65535.65535" Attributes="0" SourcePath="watch Sales-cache\part1\output-info.ini" SelfReg="false"/>
+    <ROW File="watch.msi" Component_="watch.msi" FileName="watch.msi" Version="65535.65535.65535.65535" Attributes="0" SourcePath="watch Sales-SetupFiles\watch.msi" SelfReg="false"/>
+    <ROW File="watchSales.aip" Component_="favicon.ico" FileName="WATCHS~1.AIP|watch Sales.aip" Version="65535.65535.65535.65535" Attributes="0" SourcePath="watch Sales.aip" SelfReg="false"/>
+    <ROW File="sales.db_2" Component_="sales.db_1" FileName="sales.db" Version="65535.65535.65535.65535" Attributes="0" SourcePath="WatchSalesApp\sales.db" SelfReg="false"/>
+    <ROW File="watch_date.py" Component_="favicon.ico" FileName="WATCH_~1.PY|watch_date.py" Version="65535.65535.65535.65535" Attributes="0" SourcePath="watch_date.py" SelfReg="false"/>
+    <ROW File="watch_sales.db" Component_="favicon.ico" FileName="WATCH_~1.DB|watch_sales.db" Version="65535.65535.65535.65535" Attributes="0" SourcePath="watch_sales.db" SelfReg="false"/>
+    <ROW File="watch_sales_appcopy2.py" Component_="favicon.ico" FileName="WATCH_~2.PY|watch_sales_app copy 2.py" Version="65535.65535.65535.65535" Attributes="0" SourcePath="watch_sales_app copy 2.py" SelfReg="false"/>
+    <ROW File="watch_sales_app.py" Component_="favicon.ico" FileName="WATCH_~3.PY|watch_sales_app.py" Version="65535.65535.65535.65535" Attributes="0" SourcePath="watch_sales_app.py" SelfReg="false"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.BuildComponent">
+    <ROW BuildKey="DefaultBuild" BuildName="DefaultBuild" BuildOrder="1" BuildType="0" PackageFileName="watch" Languages="sq" InstallationType="4" UseLargeSchema="true"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.DictionaryComponent">
+    <ROW Path="&lt;AI_DICTS&gt;ui.ail"/>
+    <ROW Path="&lt;AI_DICTS&gt;ui_sq.ail"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.FragmentComponent">
+    <ROW Fragment="CommonUI.aip" Path="&lt;AI_FRAGS&gt;CommonUI.aip"/>
+    <ROW Fragment="FolderDlg.aip" Path="&lt;AI_THEMES&gt;classic\fragments\FolderDlg.aip"/>
+    <ROW Fragment="MaintenanceTypeDlg.aip" Path="&lt;AI_THEMES&gt;classic\fragments\MaintenanceTypeDlg.aip"/>
+    <ROW Fragment="MaintenanceWelcomeDlg.aip" Path="&lt;AI_THEMES&gt;classic\fragments\MaintenanceWelcomeDlg.aip"/>
+    <ROW Fragment="SequenceDialogs.aip" Path="&lt;AI_THEMES&gt;classic\fragments\SequenceDialogs.aip"/>
+    <ROW Fragment="Sequences.aip" Path="&lt;AI_FRAGS&gt;Sequences.aip"/>
+    <ROW Fragment="StaticUIStrings.aip" Path="&lt;AI_FRAGS&gt;StaticUIStrings.aip"/>
+    <ROW Fragment="Themes.aip" Path="&lt;AI_FRAGS&gt;Themes.aip"/>
+    <ROW Fragment="UI.aip" Path="&lt;AI_THEMES&gt;classic\fragments\UI.aip"/>
+    <ROW Fragment="Validation.aip" Path="&lt;AI_FRAGS&gt;Validation.aip"/>
+    <ROW Fragment="VerifyRemoveDlg.aip" Path="&lt;AI_THEMES&gt;classic\fragments\VerifyRemoveDlg.aip"/>
+    <ROW Fragment="VerifyRepairDlg.aip" Path="&lt;AI_THEMES&gt;classic\fragments\VerifyRepairDlg.aip"/>
+    <ROW Fragment="WelcomeDlg.aip" Path="&lt;AI_THEMES&gt;classic\fragments\WelcomeDlg.aip"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiBinaryComponent">
+    <ROW Name="aicustact.dll" SourcePath="&lt;AI_CUSTACTS&gt;aicustact.dll"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiControlEventComponent">
+    <ROW Dialog_="WelcomeDlg" Control_="Next" Event="NewDialog" Argument="FolderDlg" Condition="AI_INSTALL" Ordering="1"/>
+    <ROW Dialog_="FolderDlg" Control_="Next" Event="NewDialog" Argument="VerifyReadyDlg" Condition="AI_INSTALL" Ordering="201"/>
+    <ROW Dialog_="FolderDlg" Control_="Back" Event="NewDialog" Argument="WelcomeDlg" Condition="AI_INSTALL" Ordering="1"/>
+    <ROW Dialog_="MaintenanceWelcomeDlg" Control_="Next" Event="NewDialog" Argument="MaintenanceTypeDlg" Condition="AI_MAINT" Ordering="99"/>
+    <ROW Dialog_="VerifyReadyDlg" Control_="Install" Event="EndDialog" Argument="Return" Condition="AI_MAINT" Ordering="198"/>
+    <ROW Dialog_="VerifyReadyDlg" Control_="Back" Event="NewDialog" Argument="CustomizeDlg" Condition="AI_MAINT" Ordering="202"/>
+    <ROW Dialog_="VerifyReadyDlg" Control_="Install" Event="EndDialog" Argument="Return" Condition="AI_INSTALL" Ordering="197"/>
+    <ROW Dialog_="VerifyReadyDlg" Control_="Back" Event="NewDialog" Argument="FolderDlg" Condition="AI_INSTALL" Ordering="201"/>
+    <ROW Dialog_="CustomizeDlg" Control_="Next" Event="NewDialog" Argument="VerifyReadyDlg" Condition="AI_MAINT" Ordering="101"/>
+    <ROW Dialog_="CustomizeDlg" Control_="Back" Event="NewDialog" Argument="MaintenanceTypeDlg" Condition="AI_MAINT" Ordering="1"/>
+    <ROW Dialog_="MaintenanceTypeDlg" Control_="ChangeButton" Event="NewDialog" Argument="CustomizeDlg" Condition="AI_MAINT" Ordering="501"/>
+    <ROW Dialog_="MaintenanceTypeDlg" Control_="Back" Event="NewDialog" Argument="MaintenanceWelcomeDlg" Condition="AI_MAINT" Ordering="1"/>
+    <ROW Dialog_="MaintenanceTypeDlg" Control_="RemoveButton" Event="NewDialog" Argument="VerifyRemoveDlg" Condition="AI_MAINT AND InstallMode=&quot;Remove&quot;" Ordering="601"/>
+    <ROW Dialog_="VerifyRemoveDlg" Control_="Back" Event="NewDialog" Argument="MaintenanceTypeDlg" Condition="AI_MAINT AND InstallMode=&quot;Remove&quot;" Ordering="1"/>
+    <ROW Dialog_="MaintenanceTypeDlg" Control_="RepairButton" Event="NewDialog" Argument="VerifyRepairDlg" Condition="AI_MAINT AND InstallMode=&quot;Repair&quot;" Ordering="601"/>
+    <ROW Dialog_="VerifyRepairDlg" Control_="Back" Event="NewDialog" Argument="MaintenanceTypeDlg" Condition="AI_MAINT AND InstallMode=&quot;Repair&quot;" Ordering="1"/>
+    <ROW Dialog_="VerifyRepairDlg" Control_="Repair" Event="EndDialog" Argument="Return" Condition="AI_MAINT AND InstallMode=&quot;Repair&quot;" Ordering="399" Options="1"/>
+    <ROW Dialog_="VerifyRemoveDlg" Control_="Remove" Event="EndDialog" Argument="Return" Condition="AI_MAINT AND InstallMode=&quot;Remove&quot;" Ordering="299" Options="1"/>
+    <ROW Dialog_="PatchWelcomeDlg" Control_="Next" Event="NewDialog" Argument="VerifyReadyDlg" Condition="AI_PATCH" Ordering="201"/>
+    <ROW Dialog_="ResumeDlg" Control_="Install" Event="EndDialog" Argument="Return" Condition="AI_RESUME" Ordering="299"/>
+    <ROW Dialog_="VerifyReadyDlg" Control_="Install" Event="EndDialog" Argument="Return" Condition="AI_PATCH" Ordering="199"/>
+    <ROW Dialog_="VerifyReadyDlg" Control_="Back" Event="NewDialog" Argument="PatchWelcomeDlg" Condition="AI_PATCH" Ordering="203"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiCreateFolderComponent">
+    <ROW Directory_="APPDIR" Component_="APPDIR" ManualDelete="true"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiCustActComponent">
+    <ROW Action="AI_DOWNGRADE" Type="19" Target="4010"/>
+    <ROW Action="AI_DpiContentScale" Type="1" Source="aicustact.dll" Target="DpiContentScale"/>
+    <ROW Action="AI_EnableDebugLog" Type="321" Source="aicustact.dll" Target="EnableDebugLog"/>
+    <ROW Action="AI_InstallModeCheck" Type="1" Source="aicustact.dll" Target="UpdateInstallMode" WithoutSeq="true"/>
+    <ROW Action="AI_PREPARE_UPGRADE" Type="65" Source="aicustact.dll" Target="PrepareUpgrade"/>
+    <ROW Action="AI_PRESERVE_INSTALL_TYPE" Type="65" Source="aicustact.dll" Target="PreserveInstallType"/>
+    <ROW Action="AI_RESTORE_LOCATION" Type="65" Source="aicustact.dll" Target="RestoreLocation"/>
+    <ROW Action="AI_ResolveKnownFolders" Type="1" Source="aicustact.dll" Target="AI_ResolveKnownFolders"/>
+    <ROW Action="AI_SHOW_LOG" Type="65" Source="aicustact.dll" Target="LaunchLogFile" WithoutSeq="true"/>
+    <ROW Action="AI_STORE_LOCATION" Type="51" Source="ARPINSTALLLOCATION" Target="[APPDIR]"/>
+    <ROW Action="SET_APPDIR" Type="307" Source="APPDIR" Target="[ProgramFilesFolder][Manufacturer]\[ProductName]"/>
+    <ROW Action="SET_SHORTCUTDIR" Type="307" Source="SHORTCUTDIR" Target="[ProgramMenuFolder][ProductName]"/>
+    <ROW Action="SET_TARGETDIR_TO_APPDIR" Type="51" Source="TARGETDIR" Target="[APPDIR]"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiFeatCompsComponent">
+    <ROW Feature_="MainFeature" Component_="APPDIR"/>
+    <ROW Feature_="MainFeature" Component_="ProductInformation"/>
+    <ROW Feature_="MainFeature" Component_="Analysis00.toc"/>
+    <ROW Feature_="MainFeature" Component_="pyimod01_archive.pyc"/>
+    <ROW Feature_="MainFeature" Component_="main.exe"/>
+    <ROW Feature_="MainFeature" Component_="mysetup.exe"/>
+    <ROW Feature_="MainFeature" Component_="sales.db"/>
+    <ROW Feature_="MainFeature" Component_="favicon.ico"/>
+    <ROW Feature_="MainFeature" Component_="monthly_report.png"/>
+    <ROW Feature_="MainFeature" Component_="cacheIndex.txt"/>
+    <ROW Feature_="MainFeature" Component_="disk1.cab"/>
+    <ROW Feature_="MainFeature" Component_="watch.msi"/>
+    <ROW Feature_="MainFeature" Component_="sales.db_1"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiInstExSeqComponent">
+    <ROW Action="AI_DOWNGRADE" Condition="AI_NEWERPRODUCTFOUND AND (UILevel &lt;&gt; 5)" Sequence="210"/>
+    <ROW Action="AI_RESTORE_LOCATION" Condition="APPDIR=&quot;&quot;" Sequence="749"/>
+    <ROW Action="AI_STORE_LOCATION" Condition="(Not Installed) OR REINSTALL" Sequence="1501"/>
+    <ROW Action="AI_PREPARE_UPGRADE" Condition="AI_UPGRADE=&quot;No&quot; AND (Not Installed)" Sequence="1399"/>
+    <ROW Action="AI_ResolveKnownFolders" Sequence="52"/>
+    <ROW Action="AI_EnableDebugLog" Sequence="51"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiInstallUISequenceComponent">
+    <ROW Action="AI_PRESERVE_INSTALL_TYPE" Sequence="199"/>
+    <ROW Action="AI_RESTORE_LOCATION" Condition="APPDIR=&quot;&quot;" Sequence="749"/>
+    <ROW Action="AI_ResolveKnownFolders" Sequence="53"/>
+    <ROW Action="AI_DpiContentScale" Sequence="52"/>
+    <ROW Action="AI_EnableDebugLog" Sequence="51"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiLaunchConditionsComponent">
+    <ROW Condition="((VersionNT &lt;&gt; 501) AND (VersionNT &lt;&gt; 502))" Description="[ProductName] nuk mund të instalohet tek [WindowsTypeNT5XDisplay]." DescriptionLocId="AI.LaunchCondition.NoNT5X" IsPredefined="true" Builds="DefaultBuild"/>
+    <ROW Condition="(VersionNT &lt;&gt; 400)" Description="[ProductName] nuk mund të instalohet tek [WindowsTypeNT40Display]." DescriptionLocId="AI.LaunchCondition.NoNT40" IsPredefined="true" Builds="DefaultBuild"/>
+    <ROW Condition="(VersionNT &lt;&gt; 500)" Description="[ProductName] nuk mund të instalohet tek [WindowsTypeNT50Display]." DescriptionLocId="AI.LaunchCondition.NoNT50" IsPredefined="true" Builds="DefaultBuild"/>
+    <ROW Condition="(VersionNT &lt;&gt; 600)" Description="[ProductName] nuk mund të instalohet tek [WindowsTypeNT60Display]." DescriptionLocId="AI.LaunchCondition.NoNT60" IsPredefined="true" Builds="DefaultBuild"/>
+    <ROW Condition="VersionNT" Description="[ProductName] nuk mund të instalohet tek [WindowsType9XDisplay]." DescriptionLocId="AI.LaunchCondition.No9X" IsPredefined="true" Builds="DefaultBuild"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiRegsComponent">
+    <ROW Registry="Manufacturer" Root="-1" Key="Software\[Manufacturer]" Name="\"/>
+    <ROW Registry="Path" Root="-1" Key="Software\[Manufacturer]\[ProductName]" Name="Path" Value="[APPDIR]" Component_="ProductInformation"/>
+    <ROW Registry="ProductName" Root="-1" Key="Software\[Manufacturer]\[ProductName]" Name="\"/>
+    <ROW Registry="Software" Root="-1" Key="Software" Name="\"/>
+    <ROW Registry="Version" Root="-1" Key="Software\[Manufacturer]\[ProductName]" Name="Version" Value="[ProductVersion]" Component_="ProductInformation"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiThemeComponent">
+    <ATTRIBUTE name="UsedTheme" value="classic"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiUpgradeComponent">
+    <ROW UpgradeCode="[|UpgradeCode]" VersionMin="0.0.1" VersionMax="[|ProductVersion]" Attributes="257" ActionProperty="OLDPRODUCTS"/>
+    <ROW UpgradeCode="[|UpgradeCode]" VersionMin="[|ProductVersion]" Attributes="2" ActionProperty="AI_NEWERPRODUCTFOUND"/>
+  </COMPONENT>
+</DOCUMENT>
